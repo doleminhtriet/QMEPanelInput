@@ -1,0 +1,1 @@
+Pattern("bt_Continue.png").targetOffset(2,1)
